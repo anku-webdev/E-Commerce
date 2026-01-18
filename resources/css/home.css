@@ -1,0 +1,161 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: rgba(104, 97, 97, 0.671);
+}
+
+/* =====================
+   HERO SECTION & CAROUSEL
+===================== */
+
+#hero-section {
+    width: 100%;
+    min-width: 450px;
+    height: auto;
+    overflow: hidden;
+}
+
+.hero-carousel {
+    width: 98%;
+    margin: 10px;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+}
+
+.slide {
+    min-width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* =====================
+   PRODUCT CATEGORY
+===================== */
+
+#product-category {
+    height: 80px;
+    width: 98%;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(1rem, 1vw, 1rem);
+    font-weight: 600;
+}
+
+#product-category span {
+    background: white;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    font-family: 'k72';
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#product-category span:hover {
+    transform: scale(1.2);
+    border: 1px solid black;
+}
+
+
+#product-category span:hover a {
+    color: #000;
+}
+
+#product-category a {
+    text-decoration: none;
+    color: #111;
+    position: relative;
+}
+
+/* underline hover effect */
+#product-category a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: black;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+#product-category a:hover::after {
+    width: 100%;
+}
+
+/* =====================
+   PRODUCTS  WAPPERS SECTION
+===================== */
+
+
+.product-wrapper {
+    width: 98%;
+    margin: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    /* border-radius: 16px; */
+    background: #fff;
+    scrollbar-width: none;
+    position: relative;
+}
+
+.product-heading {
+    /* margin-left: 6rem; */
+    width: 98%;
+    display: none;
+    margin: 10px;
+    font-weight: 500;
+    font-size: 2rem;
+    text-decoration: underline;
+}
+
+.product-card {
+    height: 300px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px 10px 0 0;
+    border-right: solid gray 1px;
+    border-top: solid gray 1px;
+
+    /* border: 1px solid black; */
+}
+
+.product-card img {
+    height: 50%;
+    width: 80%;
+    object-fit: contain;
+}
+
+.product-card img:hover {
+    transform: scale(1.05);
+}
+
+.product-desc {
+    text-align: center;
+}

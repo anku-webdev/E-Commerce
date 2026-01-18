@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "Trending Picks",
+    "name": "Women Pink Runner",
+    "price": 2299,
+    "rating": 4.6,
+    "category": "women",
+    "image": "images/women-1.png",
+    "description": "Lightweight women’s running shoe with soft cushioning."
+  },
+  {
+    "id": 2,
+    "title": "Top Selling",
+    "name": "Red Tape Classic",
+    "price": 2499,
+    "rating": 4.5,
+    "category": "men",
+    "image": "images/shoes-img8.png",
+    "description": "Lightweight running shoe with breathable mesh design."
+  },
+  {
+    "id": 3,
+    "title": "Stylish Collection",
+    "name": "Women White Casual",
+    "price": 2499,
+    "rating": 4.5,
+    "category": "women",
+    "image": "images/women-2.png",
+    "description": "Elegant white casual sneaker for daily comfort."
+  },
+  {
+    "id": 4,
+    "title": "Top Picks",
+    "name": "Nike Flex Runner",
+    "price": 3099,
+    "rating": 4.5,
+    "category": "men",
+    "image": "images/shoes-img6.png",
+    "description": "Flexible and lightweight running shoe for all ages."
+  },
+  {
+    "id": 5,
+    "title": "Trending Picks",
+    "name": "Women Grey",
+    "price": 2899,
+    "rating": 4.7,
+    "category": "women",
+    "image": "images/women-3.png",
+    "description": "Sporty women’s sneaker with breathable fabric."
+  },
+  {
+    "id": 6,
+    "title": "Stylish Collection",
+    "name": "Brown Formal",
+    "price": 3299,
+    "rating": 4.7,
+    "category": "men",
+    "image": "images/shoes-img2.png",
+    "description": "Stylish low-top sneaker perfect for everyday wear."
+  },
+  {
+    "id": 7,
+    "title": "Top Selling",
+    "name": "Red Tape Navy Casual",
+    "price": 1999,
+    "rating": 4.4,
+    "category": "men",
+    "image": "images/shoes-img1.png",
+    "description": "Comfortable casual sneaker ideal for daily use."
+  },
+  {
+    "id": 8,
+    "title": "Trending Picks",
+    "name": "Women Blue Trendy",
+    "price": 2699,
+    "rating": 4.6,
+    "category": "women",
+    "image": "images/women-4.png",
+    "description": "Trendy women sneaker with modern street style."
+  },
+  {
+    "id": 9,
+    "title": "Top Selling",
+    "name": "Adidas Street Sneaker",
+    "price": 2799,
+    "rating": 4.6,
+    "category": "men",
+    "image": "images/shoes-img5.png",
+    "description": "Trendy street-style sneaker with durable sole."
+  },
+  {
+    "id": 10,
+    "title": "Trending Picks",
+    "name": "Adidas Low-Top Retro",
+    "price": 4499,
+    "rating": 4.8,
+    "category": "men",
+    "image": "images/shoes-img3.png",
+    "description": "Iconic high-top design built for comfort and performance."
+  },
+  {
+    "id": 11,
+    "title": "Top Selling",
+    "name": "Red Tape White Sneaker",
+    "price": 1899,
+    "rating": 4.3,
+    "category": "men",
+    "image": "images/shoes-img4.png",
+    "description": "Minimal white sneaker with smooth finish."
+  },
+  {
+    "id": 12,
+    "title": "Top Picks",
+    "name": "Formal Special Edition",
+    "price": 4999,
+    "rating": 4.9,
+    "category": "men",
+    "image": "images/shoes-img7.png",
+    "description": "Premium sneaker with zoom cushioning technology."
+  },
+  {
+    "id": 13,
+    "title": "Stylish Collection",
+    "name": "Women Pink Canvas",
+    "price": 1989,
+    "rating": 4.1,
+    "category": "women",
+    "image": "images/women-5.png",
+    "description": "Comfortable canvas shoe for casual outings."
+  },
+  {
+    "id": 14,
+    "title": "Top Picks",
+    "name": "Women White Sport",
+    "price": 2599,
+    "rating": 4.4,
+    "category": "women",
+    "image": "images/women-6.png",
+    "description": "Sporty women shoe with enhanced grip."
+  },
+  {
+    "id": 15,
+    "title": "Stylish Collection",
+    "name": "Women Grey Slip-On",
+    "price": 2199,
+    "rating": 4.2,
+    "category": "women",
+    "image": "images/women-7.png",
+    "description": "Easy slip-on women shoe with breathable design."
+  },
+  {
+    "id": 16,
+    "title": "Trending Picks",
+    "name": "Women Black Active",
+    "price": 2999,
+    "rating": 4.6,
+    "category": "women",
+    "image": "images/women-8.png",
+    "description": "Active lifestyle shoe with cushioned sole."
+  },
+  {
+    "id": 17,
+    "title": "Top Picks",
+    "name": "Kids Blue Runner",
+    "price": 1499,
+    "rating": 4.3,
+    "category": "kid",
+    "image": "images/kid-1.png",
+    "description": "Lightweight kids running shoe for daily play."
+  },
+  {
+    "id": 18,
+    "title": "Stylish Collection",
+    "name": "Kids Pink Casual",
+    "price": 1399,
+    "rating": 4.2,
+    "category": "kid",
+    "image": "images/kid-2.png",
+    "description": "Comfortable kids casual shoe with soft sole."
+  },
+  {
+    "id": 20,
+    "title": "Trending Picks",
+    "name": "Kids Yellow Sport",
+    "price": 1599,
+    "rating": 4.4,
+    "category": "kid",
+    "image": "images/kid-3.png",
+    "description": "Bright sporty shoe with flexible grip for kids."
+  },
+  {
+    "id": 21,
+    "title": "Top Selling",
+    "name": "Kids Black School",
+    "price": 1299,
+    "rating": 4.1,
+    "category": "kid",
+    "image": "images/kid-4.png",
+    "description": "Durable school shoe designed for long wear."
+  },
+  {
+    "id": 22,
+    "title": "Top Selling",
+    "name": "Kids Red Runner",
+    "price": 1699,
+    "rating": 4.5,
+    "category": "kid",
+    "image": "images/kid-5.png",
+    "description": "High-energy running shoe with cushioned sole."
+  },
+  {
+    "id": 23,
+    "title": "Stylish Collection",
+    "name": "Kids Grey Slip-On",
+    "price": 1199,
+    "rating": 4.0,
+    "category": "kid",
+    "image": "images/kid-6.png",
+    "description": "Easy slip-on kids shoe with breathable fabric."
+  },
+  {
+    "id": 24,
+    "title": "Trending Picks",
+    "name": "Kids Green Outdoor",
+    "price": 1799,
+    "rating": 4.6,
+    "category": "kid",
+    "image": "images/kid-7.png",
+    "description": "Outdoor-friendly shoe built for rough play."
+  },
+  {
+    "id": 25,
+    "title": "Top Picks",
+    "name": "Kids Black Trendy Crocks",
+    "price": 1899,
+    "rating": 4.4,
+    "category": "kid",
+    "image": "images/kid-8.png",
+    "description": "Trendy kids sneaker with modern design."
+  }
+]

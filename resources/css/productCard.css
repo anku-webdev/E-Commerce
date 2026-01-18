@@ -1,0 +1,274 @@
+/* .product-container {
+    height: 60vh;
+    width: 95vh;
+    background: linear-gradient(135deg,
+            #7dd9f7 0%,
+            #7dd9f7 50%,
+            #da8d8d 50%,
+            #ffffff 100%);
+    border: 1px solid black;
+
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    height: auto;
+    width: auto;
+    display: flex;
+    margin: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+#listPrice {
+    text-decoration: line-through;
+    font-weight: 100;
+}
+
+
+.left {
+    height: 100vh;
+    width: 30vw;
+    margin: 50px 0;
+}
+
+.left-main-image {
+    margin: 0 auto;
+}
+
+.left-main-image img {
+    height: 250px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.left-sub-images {
+    display: flex;
+    gap: 2px;
+    justify-content: space-evenly;
+    padding: 2rem;
+}
+
+.left .left-sub-images img {
+    height: 100px;
+    width: 100px;
+    border: 1px solid gray;
+    object-fit: contain;
+}
+
+.right {
+    min-height: 100vh;
+    width: 50%;
+}
+
+.right-content {
+    padding: 35px 0;
+}
+
+.right-content h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.right-content .rateing {
+    font-size: 14px;
+    padding: 0.5rem 0.5rem;
+}
+
+.right-content .price {
+    display: flex;
+    gap: 10px;
+    padding: 0.5rem 0.5rem;
+
+}
+
+.price span {
+    display: flex;
+}
+
+.price span:nth-child(1) {
+    color: red;
+}
+
+.price p:nth-child(1) {
+    font-weight: bolder;
+    padding-left: 5px;
+}
+
+.price p:nth-child(2) {
+    font-weight: 100;
+}
+
+.color-options {
+    display: flex;
+    gap: 12px;
+    padding: 0.5rem 0.5em;
+}
+
+.color-box {
+    position: relative;
+    cursor: pointer;
+}
+
+/* Hide radio */
+.color-box input {
+    display: none;
+}
+
+/* Visible color circle */
+.color-box span {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 2px solid transparent;
+    transition: 0.2s ease;
+}
+
+/* Individual colors */
+.color-box.black span {
+    background: #111;
+}
+
+.color-box.red span {
+    background: #e63946;
+}
+
+.color-box.blue span {
+    background: #2f80ed;
+}
+
+/* Selected state */
+.color-box input:checked+span {
+    border-color: #2f80ed;
+    transform: scale(1.1);
+}
+
+.size-options {
+    display: flex;
+    gap: 12px;
+    padding: 0.5rem 0.5rem;
+}
+
+.size-box {
+    cursor: pointer;
+}
+
+/* Hide radio but keep state */
+.size-box input {
+    position: absolute;
+    opacity: 0;
+}
+
+/* Visible size button */
+.size-box span {
+    min-width: 52px;
+    height: 40px;
+    border: 1.5px solid #cfd6e4;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s ease;
+    background: #fff;
+}
+
+/* Hover */
+.size-box:hover span {
+    border-color: #2f80ed;
+}
+
+/* Selected */
+.size-box input:checked+span {
+    background: #2f80ed;
+    color: #fff;
+    border-color: #2f80ed;
+}
+
+/* Disabled size */
+.size-box input:disabled+span {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    border: 1.5px solid #cfd6e4;
+    width: fit-content;
+    border-radius: 6px;
+    overflow: hidden;
+    padding: 0.5rem 0.5rem;
+}
+
+.qty-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: #f5f7fb;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background: #e8efff;
+}
+
+.quantity input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    outline: none;
+}
+
+.shoping-option {
+    display: flex;
+    gap: 3rem;
+    padding: 0.5rem 0.5rem;
+}
+
+.shoping-option button {
+    padding: 1rem 5rem;
+    cursor: pointer;
+}
+
+.shoping-option button:nth-child(1) {
+    border: 2px solid darkorange;
+    background-color: orange;
+    color: white;
+    font-weight: bolder;
+}
+
+.shoping-option button:nth-child(2) {
+    background-color: rgb(100, 207, 12);
+    color: white;
+    font-weight: bolder;
+    border: 2px solid darkgreen;
+}
+
+
+
+.right-content .description h3 {
+    padding: 0.5rem 0.5rem;
+    font-size: 20px;
+    font-weight: 500;
+    /* word-wrap: break-word;
+    overflow-wrap: break-word; */
+}
+
+.right-content .description p {
+    padding: 0rem 0.5rem;
+}
+
+/* side style */
+.side {
+    border: 2px gold solid;
+    width: 20%;
+}

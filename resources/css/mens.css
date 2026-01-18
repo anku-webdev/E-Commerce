@@ -1,0 +1,109 @@
+.mens-section,
+.womens-section,
+.kids-section {
+    height: auto;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.mens-bg-container,
+.womens-bg-container,
+.kids-bg-container {
+    height: auto;
+    width: 100%;
+}
+
+.mens-bg-container img,
+.womens-bg-container img,
+.kids-bg-container img {
+    object-fit: contain;
+}
+
+.hero-shoes-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-shoes-container .filter {
+    width: 300px;
+}
+
+.shoes-card img {
+    height: 100px;
+    width: 200px;
+    object-fit: cover;
+}
+
+
+/* kids */
+.kids-section {
+    width: 100%;
+}
+
+.kids-bg-container img {
+    width: 100%;
+    height: auto;
+}
+
+/* Grid */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    margin-left: 120px;
+}
+
+/* Link */
+.product-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Card */
+.product-card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image */
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* Text */
+.product-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-rating {
+    color: orange;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    font-size: 14px;
+    color: #666;
+}

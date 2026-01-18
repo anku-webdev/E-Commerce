@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: auto;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.navbar {
+    height: 60px;
+    width: 98%;
+    margin: 10px;
+    border-radius: 52px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    box-shadow: 0 0 10px white;
+    background-color: rgb(111, 58, 226);
+    /* background-color: rgb(55, 7, 84); */
+    position: sticky;
+    top: 20px;
+    z-index: 99;
+    transition: background-color 1s ease-in-out;
+}
+
+
+/* after scrolled */
+.scrolled {
+    background-color: black;
+}
+
+
+
+.nav-overlay {
+    /* background-color: black; */
+    height: 60px;
+    border-radius: 52px;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+    left: 0;
+}
+
+.logo text {
+    color: white;
+
+}
+
+.nav-links {
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-links li a {
+    color: white;
+    position: relative;
+    text-decoration: none;
+}
+
+.nav-links li {
+    list-style-type: none;
+}
+
+
+.nav-links li a:focus {
+    color: red;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: bolder;
+
+}
+
+
+
+.nav-links li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: black;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: black;
+    cursor: pointer;
+}
+
+.nav-links li a:hover::after {
+    width: 100%;
+}
+
+.nav-icons i {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.user-details {
+    position: absolute;
+    top: 55px;
+    right: 5px;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(151, 151, 188);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    z-index: 99;
+    flex-direction: column;
+}
+
+.user-details a {
+    margin: 2px 0;
+    text-decoration: underline;
+}
+
+.user-details a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+.nav-icons:hover .user-details {
+    opacity: 1;
+    transition: 0.5s ease-in-out;
+}
+
+.nav-search form {
+    gap: 0.2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.nav-search input {
+    height: 30px;
+    width: 190px;
+    color: white;
+    font-family: 'k72';
+    border: 1px solid white;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+
+.nav-search i {
+    font-size: 1.5rem;
+}
+
+/* cursor styling*/
+.cursor {
+    position: fixed;
+    background: transparent;
+    height: 50px;
+    width: 50px;
+    box-shadow: 0 0 5px black;
+    filter: blur(1px);
+    border: 1px solid rgba(0, 0, 0, 0.973);
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+    margin-left: -15px;
+    margin-bottom: 30px;
+}
+
+
+.nav-icons .cart-no {
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 25px;
+    left: 95%;
+    height: 12px;
+    width: 12px;
+    font-size: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.account {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 5px;
+    padding: 5px;
+    cursor: pointer;
+    position: relative;
+    /* border: 2px solid black; */
+}
+
+#userdetails {}
+
+.account:hover .dropdown-lists {
+    display: inline-block;
+}
+
+.up {
+    /* display: none; */
+}
+
+.down {
+    /* display: inline; */
+}
+
+
+.account span {
+    font-size: 2px;
+    cursor: pointer;
+
+}
+
+
+.dropdown-lists {
+    background: rgb(93, 206, 93);
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 25px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    font-weight: bolder;
+    text-decoration: underline;
+    cursor: pointer;
+    display: none;
+}

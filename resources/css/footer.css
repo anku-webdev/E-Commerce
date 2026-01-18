@@ -1,0 +1,45 @@
+ footer {
+     background: #10407eff;
+     color: #fff;
+     text-align: center;
+     padding: 20px 0;
+     font-family: Arial, sans-serif;
+ }
+
+ .social-media {
+     margin-bottom: 15px;
+ }
+
+ .social-media a {
+     color: #fff;
+     margin: 0 12px;
+     font-size: 24px;
+     display: inline-block;
+     transition: transform 0.3s ease, color 0.3s ease;
+ }
+
+ .social-media a:hover {
+     transform: translateY(-5px);
+     color: #1da1f2;
+ }
+
+ .social-media a:nth-child(1):hover {
+     color: #1da1f2;
+ }
+
+ .social-media a:nth-child(2):hover {
+     color: #793c47ff;
+ }
+
+ .social-media a:nth-child(3):hover {
+     color: #0077b5;
+ }
+
+ .social-media a:nth-child(4):hover {
+     color: #333;
+ }
+
+ .copy-right {
+     font-size: 14px;
+     opacity: 0.8;
+ }
